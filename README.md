@@ -30,7 +30,6 @@ Reproducible R + D3.js climate analytics product with **12,187 daily observation
 ## Other work
 
 - [Interpretable Reddit Mental Health Text Classification](https://github.com/Hilbert-sun/5145-mental-health-detection) — TF-IDF, logistic regression vs. Naive Bayes, error analysis, threshold trade-offs. `R`
-- [FIT5197 Happiness Prediction](https://github.com/Hilbert-sun/mental-health-happiness-prediction) — coursework: Kaggle regression/classification with ensemble models. `R`
 
 ## Stack
 
